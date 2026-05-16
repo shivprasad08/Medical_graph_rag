@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Logs
+logs/
+
+# Data
+data/raw/
+data/processed/
+
+# Streamlit
+.streamlit/
+
+# Testing
+.pytest_cache/
